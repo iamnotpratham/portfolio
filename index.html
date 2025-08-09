@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratham Kapoor Chouhan - Fresh Creative Mind & Aspiring Digital Professional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>Pratham Chouhan</h2>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#why-choose" class="nav-link">Why Me</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--sm">WhatsApp Me</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Background -->
+    <section class="hero" id="home">
+        <div class="hero-3d-container">
+            <canvas id="hero3d"></canvas>
+        </div>
+        <div class="container hero-overlay">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Aspiring Digital Professional & Fresh Creative Mind</h1>
+                    <p class="hero-subtitle">Bringing Fresh Perspectives and Unlimited Enthusiasm to Your Projects</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Years (Just Starting!)</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Ready</span>
+                            <span class="stat-label">For My First!</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Motivation</span>
+                        </div>
+                    </div>
+                    <div class="hero-skills">
+                        <span class="skill-badge">Eager Learning</span>
+                        <span class="skill-badge">Creative Thinking</span>
+                        <span class="skill-badge">Fresh Perspective</span>
+                        <span class="skill-badge">Dedication</span>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--lg">Start Your Project</a>
+                        <button class="btn btn--outline btn--lg">View My Approach</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-3d">
+                        <canvas id="profile3d"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with 3D Rotating Card -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Fresh graduate ready to bring new energy and modern perspectives to your projects</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Hello, I'm Pratham Kapoor Chouhan</h3>
+                    <p>I may be new to the professional world, but I bring something invaluable: fresh eyes, unlimited enthusiasm, and a burning desire to prove myself. While I don't have years of experience, I have what many seasoned professionals lose over time - genuine excitement for every project and the hunger to exceed expectations.</p>
+                    <p>I believe that being new to the field is actually an advantage. I approach every challenge without preconceived limitations, armed with the latest tools and trends. My competitive pricing reflects not inexperience, but an investment in building lasting relationships and an impressive portfolio.</p>
+                    <div class="about-3d">
+                        <canvas id="about3d"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section with Interactive 3D Icons -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Services</h2>
+                <p>Fresh approaches to digital challenges with competitive pricing</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-shape="cube">
+                    <div class="service-3d">
+                        <canvas class="service-canvas"></canvas>
+                    </div>
+                    <div class="service-icon">📚</div>
+                    <h3>Learning & Growing</h3>
+                    <p>Taking on projects while continuously learning and improving</p>
+                    <div class="service-features">
+                        <span>Eager to Learn</span>
+                        <span>Full Dedication</span>
+                        <span>Modern Approach</span>
+                        <span>Regular Updates</span>
+                    </div>
+                    <div class="service-price">Starting from ₹500</div>
+                </div>
+                <div class="service-card" data-shape="sphere">
+                    <div class="service-3d">
+                        <canvas class="service-canvas"></canvas>
+                    </div>
+                    <div class="service-icon">🎨</div>
+                    <h3>Creative Exploration</h3>
+                    <p>Fresh creative ideas and willingness to experiment</p>
+                    <div class="service-features">
+                        <span>Creative Thinking</span>
+                        <span>Fresh Ideas</span>
+                        <span>Open to Feedback</span>
+                        <span>Artistic Vision</span>
+                    </div>
+                    <div class="service-price">Starting from ₹300</div>
+                </div>
+                <div class="service-card" data-shape="pyramid">
+                    <div class="service-3d">
+                        <canvas class="service-canvas"></canvas>
+                    </div>
+                    <div class="service-icon">💻</div>
+                    <h3>Digital Assistance</h3>
+                    <p>General digital tasks and basic web development</p>
+                    <div class="service-features">
+                        <span>Basic Web Skills</span>
+                        <span>Digital Tools</span>
+                        <span>Quick Learning</span>
+                        <span>Reliable Support</span>
+                    </div>
+                    <div class="service-price">Starting from ₹200</div>
+                </div>
+                <div class="service-card" data-shape="torus">
+                    <div class="service-3d">
+                        <canvas class="service-canvas"></canvas>
+                    </div>
+                    <div class="service-icon">💡</div>
+                    <h3>Fresh Ideas</h3>
+                    <p>Brainstorming and bringing new perspectives to projects</p>
+                    <div class="service-features">
+                        <span>Innovation</span>
+                        <span>Problem Solving</span>
+                        <span>Research Skills</span>
+                        <span>Unique Approach</span>
+                    </div>
+                    <div class="service-price">Starting from ₹100</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section with 3D Visualization -->
+    <section class="benefits" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Me?</h2>
+                <p>Discover the unique advantages of working with a motivated fresh talent</p>
+            </div>
+            <div class="benefits-3d-container">
+                <canvas id="benefits3d"></canvas>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h4>Fresh Perspective</h4>
+                    <p>New ideas without industry bias or preconceived limitations</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>Highly Motivated</h4>
+                    <p>Extra effort and dedication to prove capabilities and build reputation</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>Affordable Rates</h4>
+                    <p>Competitive pricing while building portfolio and gaining experience</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>Latest Trends</h4>
+                    <p>Up-to-date with current technologies and modern design practices</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>Dedicated Attention</h4>
+                    <p>Full focus and attention on your project with regular communication</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>Continuous Learning</h4>
+                    <p>Always improving skills and staying current with industry developments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Future Client Testimonials</h2>
+                <p>Here's what clients will say about working with me</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p>"Ready to work with someone who brings fresh energy and dedication to projects!"</p>
+                    <div class="testimonial-author">
+                        <strong>Future Client #1</strong>
+                        <span>Your Company</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p>"Looking for affordable, motivated talent? Pratham is ready to deliver!"</p>
+                    <div class="testimonial-author">
+                        <strong>Future Client #2</strong>
+                        <span>Your Business</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p>"Perfect for projects that need a fresh perspective and modern approach!"</p>
+                    <div class="testimonial-author">
+                        <strong>Future Client #3</strong>
+                        <span>Your Startup</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with 3D Animated Form -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Start Something Amazing</h2>
+                <p>Ready to give a fresh talent a chance? Let's discuss your project!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>pratham9563@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <p>+91 8250791848</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">⏰</span>
+                        <div>
+                            <strong>Availability</strong>
+                            <p>Available and Ready for New Projects!</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">⚡</span>
+                        <div>
+                            <strong>Response Time</strong>
+                            <p>Within 2-4 hours</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <div class="contact-form-3d">
+                        <canvas id="contact3d"></canvas>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service" class="form-label">Service Type</label>
+                                <select id="service" name="service" class="form-control" required>
+                                    <option value="">Select a service</option>
+                                    <option value="learning-growing">Learning & Growing</option>
+                                    <option value="creative-exploration">Creative Exploration</option>
+                                    <option value="digital-assistance">Digital Assistance</option>
+                                    <option value="fresh-ideas">Fresh Ideas</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget" class="form-label">Project Budget</label>
+                                <select id="budget" name="budget" class="form-control" required>
+                                    <option value="">Select budget range</option>
+                                    <option value="under-500">Under ₹500</option>
+                                    <option value="500-1000">₹500 - ₹1,000</option>
+                                    <option value="1000-2500">₹1,000 - ₹2,500</option>
+                                    <option value="2500-5000">₹2,500 - ₹5,000</option>
+                                    <option value="over-5000">Over ₹5,000</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Project Description</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                        <div class="contact-quick-actions">
+                            <a href="https://wa.me/918250791848" target="_blank" class="btn btn--outline btn--full-width">Quick WhatsApp</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Pratham Kapoor Chouhan</h3>
+                    <p>Aspiring Digital Professional & Fresh Creative Mind</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <a href="#services">Learning & Growing</a>
+                        <a href="#services">Creative Exploration</a>
+                        <a href="#services">Digital Assistance</a>
+                        <a href="#services">Fresh Ideas</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>About</h4>
+                        <a href="#about">My Story</a>
+                        <a href="#why-choose">Why Choose Me</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Connect</h4>
+                        <a href="https://wa.me/918250791848" target="_blank">WhatsApp</a>
+                        <a href="mailto:pratham9563@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pratham Kapoor Chouhan. All rights reserved. Ready to start something amazing!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
