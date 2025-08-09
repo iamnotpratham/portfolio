@@ -535,6 +535,41 @@ function animate() {
 }
 
 // Handle window resize for all scenes
+
+function initCursorShower() {
+    document.addEventListener('mousemove', function(e) {
+        // To avoid creating too many particles and slowing down the browser,
+        // let's add a little randomness to when we create a particle.
+        if (Math.random() > 0.75) {
+            return;
+        }
+
+        let particle = document.createElement('div');
+        particle.style.position = 'absolute';
+        particle.style.left = (e.pageX + (Math.random() - 0.5) * 10) + 'px';
+        particle.style.top = (e.pageY + (Math.random() - 0.5) * 10) + 'px';
+        particle.style.width = (Math.random() * 3 + 2) + 'px';
+        particle.style.height = particle.style.width;
+        particle.style.backgroundColor = `hsl(${Math.random() * 60 + 170}, 70%, 70%)`; // a nice teal/cyan range
+        particle.style.borderRadius = '50%';
+        particle.style.zIndex = '9999';
+        particle.style.pointerEvents = 'none';
+        document.body.appendChild(particle);
+
+        let animation = particle.animate([
+            { transform: 'translate(0, 0) scale(1)', opacity: 1 },
+            { transform: `translate(${(Math.random() - 0.5) * 40}px, ${Math.random() * 100 + 100}px) scale(0)`, opacity: 0 }
+        ], {
+            duration: Math.random() * 1000 + 1000,
+            easing: 'ease-out'
+        });
+
+        animation.onfinish = function() {
+            particle.remove();
+        };
+    });
+}
+
 function handleGlobalResize() {
     // Resize hero scene
     if (scenes.hero) {
@@ -951,6 +986,7 @@ function initRegularFunctionality() {
     handleNavbarScroll();
     animateOnScroll();
     initHeroAnimation();
+    initCursorShower();
 }
 
 // Cleanup function for when page is unloaded
